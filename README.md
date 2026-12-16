@@ -1,4 +1,7 @@
-# Liquid Glass Tab Bar
+<p align="center">
+  
+<h1># Liquid Glass Tab Bar </h1>
+</p>
 
 <p align="center">
   <strong>An iOS-inspired Liquid Glass tab bar built with pure CSS and Vanilla JavaScript.</strong>
