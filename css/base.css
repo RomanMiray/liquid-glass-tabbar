@@ -1,0 +1,24 @@
+:root{
+  --bg:#000000;
+  --text:#f5f2ec;
+  --text-dim:rgba(245,242,236,.56);
+  --accent-a:#f4f0e8;
+  --tab-label-active:#f4f0e8;
+  --tabbar-h:60px;
+  --tabbar-gap:3px;
+}
+
+*{box-sizing:border-box;}
+html,body{height:100%;margin:0;}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  position:relative;
+}
