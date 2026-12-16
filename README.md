@@ -1,6 +1,6 @@
 <p align="center">
   
-<h1># Liquid Glass Tab Bar </h1>
+<h1>Liquid Glass Tab Bar </h1>
 </p>
 
 <p align="center">
