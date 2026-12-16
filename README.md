@@ -15,8 +15,6 @@
   <a href="https://github.com/RomanMiray/liquid-glass-tabbar">GitHub Repository</a>
 </p>
 
----
-
 ## ✨ Overview
 
 <img width="324" height="75" alt="Screenshot 2026-12-16 at 12 34 48" src="https://github.com/user-attachments/assets/3437b1ee-0c69-47c6-b299-ea64adcb5f0d" />
